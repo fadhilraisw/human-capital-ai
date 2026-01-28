@@ -1,0 +1,13 @@
+# Abaikan folder Virtual Environment (karena ukurannya besar & beda tiap laptop)
+venv/
+env/
+
+# Abaikan sampah Mac
+.DS_Store
+
+# Abaikan file cache Python (sampah hasil compile)
+__pycache__/
+*.pyc
+
+# Abaikan file setting VS Code (karena setting tiap orang beda)
+.vscode/
